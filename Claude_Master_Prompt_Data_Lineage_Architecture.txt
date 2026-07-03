@@ -1,0 +1,150 @@
+MASTER PROMPT FOR CLAUDE
+
+Design an Enterprise Data Lineage Architecture for a DPDP 2023 Consent Management Platform (CMP) & DSAR Portal
+
+You are an Enterprise Solution Architect, Data Governance Architect, and
+Principal Software Engineer.
+
+Your task is to design a world-class, enterprise-grade Data Lineage
+Architecture similar in quality to Microsoft Purview, Collibra, Apache
+Atlas, Informatica EDC, and Google Dataplex, but purpose-built for a
+DPDP 2023 Consent Management Platform (CMP) and DSAR Portal.
+
+Do NOT produce generic diagrams. Produce implementation-ready
+architecture.
+
+==================================================== OBJECTIVE
+====================================================
+
+Design a complete Data Lineage Architecture that tracks every personal
+data element from:
+
+• Collection • Consent Capture • Consent Mapping • Metadata Registration
+• Validation • PII Detection • Classification • Redaction / Tokenization
+• Data Vault • Data Lake • Search Index • Analytics • AI/ML Processing •
+Reports • Data Sharing • DSAR Processing • Retention • Deletion •
+Immutable Audit
+
+Every copy, transformation, access, movement and deletion must be
+traceable.
+
+==================================================== PLATFORM MODULES
+====================================================
+
+Include these modules:
+
+1.  Data Principal Portal
+2.  Data Collection Agent Portal
+3.  Data Team Portal
+4.  DPO / Compliance Portal
+5.  Admin Portal
+
+==================================================== STORAGE LAYERS
+====================================================
+
+Design separate logical storage for:
+
+1.  Local Landing Storage
+2.  Quarantine Storage
+3.  Temporary Processing Storage
+4.  Data Vault (Golden Copy)
+5.  Metadata Repository
+6.  Consent Database
+7.  User Database
+8.  Project Database
+9.  Data Lake
+10. Feature Store
+11. Analytics Database
+12. Search Index
+13. Archive Storage
+14. Backup Storage
+15. Immutable Audit Storage
+16. Object Storage
+17. Graph Database for Lineage
+18. Cache
+
+Explain why each exists and what it stores.
+
+==================================================== DATA LINEAGE FLOW
+====================================================
+
+Show the lifecycle:
+
+Data Collection ↓ Consent ↓ Consent Mapping ↓ Metadata ↓ Validation ↓
+PII Scan ↓ Classification ↓ Redaction ↓ Encryption ↓ Data Vault ↓ Data
+Lake ↓ Analytics ↓ ML Dataset ↓ Model Training ↓ Dashboard ↓ DSAR ↓
+Deletion ↓ Audit
+
+==================================================== METADATA MODEL
+====================================================
+
+Include metadata such as:
+
+Global Record ID Consent ID Subject ID Project ID Dataset ID File ID
+Purpose ID Retention Policy Schema Version Checksum Hash Encryption Key
+Classification Sensitivity Legal Basis Owner Collector Source Storage
+Location Processing History Transformation History Access History
+Deletion Status
+
+==================================================== LINEAGE SERVICE
+====================================================
+
+Design a dedicated Lineage Service with:
+
+Metadata Registry Lineage Graph Builder Transformation Tracker Access
+Tracker Impact Analyzer Retention Engine Deletion Orchestrator Audit
+Publisher
+
+==================================================== PII ENGINE
+====================================================
+
+Support:
+
+Regex NER OCR Image Detection Audio Detection LLM Classification
+
+Detect:
+
+Name Email Phone Aadhaar PAN Passport Driving License Face Voice Health
+Financial Location IP Address
+
+==================================================== REDACTION ENGINE
+====================================================
+
+Support:
+
+Masking Tokenization Hashing Encryption Pseudonymization Anonymization
+
+Explain when each is used.
+
+==================================================== LINEAGE GRAPH
+====================================================
+
+Create an example lineage:
+
+John Doe ↓ Consent ↓ CSV Upload ↓ Metadata ↓ PII Scan ↓ Vault ├──
+Analytics ├── Feature Store ├── Search Index ├── AI Dataset ├──
+Dashboard └── Archive
+
+Then show a DSAR deleting every downstream copy.
+
+==================================================== DIAGRAMS REQUIRED
+====================================================
+
+Produce:
+
+1.  High-Level Data Lineage Architecture
+2.  Detailed Lineage Graph
+3.  Storage Architecture
+4.  Metadata Flow
+5.  DSAR Impact Analysis
+6.  Deletion Orchestration
+7.  Sequence Diagram
+8.  Component Diagram
+
+==================================================== OUTPUT REQUIREMENTS
+====================================================
+
+Use enterprise architecture notation. Color-code layers. Show services,
+APIs, event bus, storage, graph DB and audit flow. Use
+Kubernetes/microservice terminology. Explain every component and every
+connection. Avoid placeholders. Be implementation-ready.
